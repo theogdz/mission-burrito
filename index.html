@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mission Burrito Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>The Mission Burrito Review</h1>
+            <p class="subtitle">In search of the perfect foil-wrapped cylinder.</p>
+            <p class="date">November 15, 2025 • By Ava</p>
+        </div>
+    </header>
+
+    <main class="blog-container">
+        <article>
+            <section id="story">
+                <h2>The Mission: Theo's Surprise Birthday</h2>
+                <p class="drop-cap">I enlisted a group of friends for a critical, covert mission: finding the ultimate
+                    burrito in San Francisco's legendary Mission District!</p>
+                <p>This high-stakes tasting was actually a <strong>SURPRISE BIRTHDAY PARTY for Theo</strong>. I wanted
+                    to combine two of his favorite things: spending time with all of you, and truly epic burritos. To
+                    settle the neighborhood score once and for all, we conducted a blind tasting and ranking of burritos
+                    from the 8 highest-rated local taquerias.</p>
+                <p>The operation was top-secret. I asked everyone to keep it under wraps, and any help with burrito
+                    procurement was a lifesaver. We gathered with our tastebuds ready, determined to find the champion.
+                </p>
+            </section>
+
+            <section id="map-section">
+                <h2>The Route</h2>
+                <p>We hit 8 of the most legendary spots in the Mission. Here is the trail of destruction (and
+                    deliciousness) we left behind.</p>
+                <div id="map"></div>
+                <p class="map-caption"><a
+                        href="https://www.google.com/maps/dir/New+Castillito+Taqueria/Taqueria+Cancun/Se%C3%B1or+Sisig+(SF+Mission)/El+Metate/La+Palma+Mexicatessen/Taqueria+Guadalajara/Taquer%C3%ADa+El+Farolito/La+Taqueria/@37.7577147,-122.4206932,15.7z/data=!4m50!4m49!1m5!1m1!1s0x808f7e23403a9f9f:0x3430ad921cd68af!2m2!1d-122.4197095!2d37.7635775!1m5!1m1!1s0x808f7e3c8eb51907:0xcb42d8bec07e7963!2m2!1d-122.4194111!2d37.7604861!1m5!1m1!1s0x808f7f5f0d017435:0x260043e595e25703!2m2!1d-122.4213259!2d37.757149!1m5!1m1!1s0x808f7fd8f2fa7369:0xa28be16f8b915c33!2m2!1d-122.4096395!2d37.7557707!1m5!1m1!1s0x808f7e48e2ed257d:0xe881a65b921b318c!2m2!1d-122.4099537!2d37.7528716!1m5!1m1!1s0x808f7e47af7a2c61:0xd0f3fa2c8282a511!2m2!1d-122.4150422!2d37.7525438!1m5!1m1!1s0x808f7e474d4864e5:0xc3479e37f17ac921!2m2!1d-122.4183497!2d37.752641!1m5!1m1!1s0x808f7e46d50136ad:0x21fce96ce541e475!2m2!1d-122.4181837!2d37.7508785!3e2?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank">View full route on Google Maps</a></p>
+            </section>
+
+            <section id="process">
+                <h2>The Process</h2>
+                <ol class="process-list">
+                    <li><strong>Selection:</strong> Everyone chose one kind of meat (Carne Asada, Chorizo, or Pastor).
+                    </li>
+                    <li><strong>Tasting:</strong> Everyone had one slice of each of the 8 burritos.</li>
+                    <li><strong>Evaluation:</strong> People evaluated the best burrito, added comments, and ranked them
+                        from 1 to 8.</li>
+                    <li><strong>Calculation:</strong> Final scores were calculated to determine the winner.</li>
+                </ol>
+            </section>
+
+            <section id="winner">
+                <h2>The Verdict</h2>
+                <p>After hours of deliberation and thousands of calories consumed, one burrito stood above the rest. It
+                    wasn't just about size or spice; it was about balance.</p>
+                <div id="winner-card" class="winner-card">
+                    <!-- Injected by JS -->
+                </div>
+            </section>
+
+            <section id="quotes">
+                <h2>Overheard at the Table</h2>
+                <div id="quotes-container">
+                    <!-- Injected by JS -->
+                </div>
+            </section>
+
+            <section id="rankings">
+                <h2>The Full Rankings</h2>
+                <p>The competition was fierce. Judges ranked each burrito from 1 (Best) to 8 (Worst). Here is how the
+                    field stacked up.</p>
+                <div class="table-container">
+                    <table id="rankings-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Establishment</th>
+                                <th>Avg Rank</th>
+                                <th>Carne Asada</th>
+                                <th>Chorizo</th>
+                                <th>Pastor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="insights">
+                <h2>By The Numbers</h2>
+                <p>Data reveals truth. We analyzed the rankings to see which categories performed best.</p>
+                <div class="chart-container">
+                    <h3>Category Performance</h3>
+                    <p class="chart-caption">Average ranking by meat type (Lower is better)</p>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+            </section>
+
+            <section id="party-photos">
+                <h2>The Party</h2>
+                <p>It wasn't just about the burritos. It was about the people.</p>
+                <div class="gallery-grid" id="party-grid">
+                    <!-- Injected by JS -->
+                </div>
+            </section>
+
+            <section id="gallery">
+                <h2>The Score Sheets</h2>
+                <p>The raw data, scribbled in the heat of battle.</p>
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- Injected by JS -->
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2025 The Mission Burrito Council. All rights reserved.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Extra script to render quotes
+        document.addEventListener('DOMContentLoaded', () => {
+            const quotesContainer = document.getElementById('quotes-container');
+            // Collect ALL quotes from all burritos
+            const allQuotes = BURRITO_DATA.flatMap(b => b.quotes.map(q => `"${q}" — on ${b.name}`));
+
+            if (allQuotes.length === 0) {
+                quotesContainer.innerHTML = `<div class="quote-box">"The burritos spoke for themselves." — Anonymous</div>`;
+                return;
+            }
+
+            // Shuffle array to mix them up
+            const shuffled = allQuotes.sort(() => 0.5 - Math.random());
+
+            quotesContainer.innerHTML = shuffled.map(q => `
+                <div class="quote-box">${q}</div>
+            `).join('');
+        });
+    </script>
+</body>
+
+</html>

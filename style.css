@@ -1,0 +1,275 @@
+:root {
+    --primary: #000000;
+    --secondary: #666666;
+    --accent: #8b0000;
+    /* Dark Red for accents */
+    --bg: #fdfdfd;
+    /* Off-white paper look */
+    --border: #e2e2e2;
+    --font-heading: 'Merriweather', serif;
+    /* NYT uses Cheltenham, Merriweather is close */
+    --font-body: 'Merriweather', serif;
+    /* Georgia-like */
+    --font-ui: 'Inter', sans-serif;
+    /* For charts/tables */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg);
+    color: #333;
+    line-height: 1.6;
+    font-size: 19px;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: #000;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Header */
+.hero {
+    border-bottom: 1px solid #000;
+    padding: 2rem 0;
+    text-align: center;
+    margin-bottom: 3rem;
+    background: #fff;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.subtitle {
+    font-family: var(--font-ui);
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.date {
+    font-family: var(--font-ui);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #888;
+}
+
+/* Main Layout */
+.blog-container {
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+article {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 4rem;
+}
+
+/* Typography */
+p {
+    margin-bottom: 1.5rem;
+}
+
+.drop-cap::first-letter {
+    float: left;
+    font-size: 4.5rem;
+    line-height: 0.8;
+    padding-right: 0.5rem;
+    padding-top: 0.1rem;
+    font-weight: 700;
+    color: #000;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    border-top: 1px solid #000;
+    padding-top: 0.5rem;
+    display: inline-block;
+    width: 100%;
+}
+
+/* Process List */
+.process-list {
+    list-style-position: inside;
+    margin: 2rem 0;
+    padding-left: 1rem;
+}
+
+.process-list li {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.process-list strong {
+    color: var(--primary);
+}
+
+.process-list strong {
+    color: var(--primary);
+}
+
+/* Map */
+#map {
+    height: 400px;
+    width: 100%;
+    border: 1px solid var(--border);
+    margin-top: 1rem;
+    z-index: 1;
+    /* Ensure it sits below other overlays if any */
+}
+
+.map-caption {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.map-caption a {
+    color: var(--text-light);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--text-light);
+}
+
+.map-caption a:hover {
+    color: var(--primary);
+    border-bottom: 1px solid var(--primary);
+}
+
+/* Winner Card */
+.winner-card {
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    padding: 2rem;
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.winner-card h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.winner-score {
+    font-family: var(--font-ui);
+    font-size: 4rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+}
+
+.winner-details {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 1rem;
+}
+
+/* Quotes */
+.quote-box {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #444;
+    border-left: 3px solid var(--accent);
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+}
+
+/* Tables */
+.table-container {
+    overflow-x: auto;
+    margin: 2rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+}
+
+th {
+    text-align: left;
+    border-bottom: 2px solid #000;
+    padding: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 0.8rem 0.5rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.rank-1 {
+    background-color: #f0f0f0;
+    font-weight: 600;
+}
+
+/* Charts */
+.chart-container {
+    margin: 3rem 0;
+}
+
+.chart-caption {
+    font-family: var(--font-ui);
+    font-size: 0.85rem;
+    color: #777;
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: grayscale(100%);
+    /* Editorial look */
+    transition: filter 0.3s;
+}
+
+.gallery-item img:hover {
+    filter: grayscale(0%);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 3rem 0;
+    font-family: var(--font-ui);
+    font-size: 0.8rem;
+    color: #999;
+    border-top: 1px solid #000;
+    margin-top: 4rem;
+}
